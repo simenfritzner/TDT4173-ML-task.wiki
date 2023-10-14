@@ -13,6 +13,6 @@ Gjøres hvis tid:
     -Research
 
 Arbeidsoppagver:
-Erik: Sinus
-Simen: Feature engineering, resarch ført og fremst
-Gustav: Modell research
+- Erik: Sinus
+- Simen: Feature engineering, resarch ført og fremst
+- Gustav: Modell research
