@@ -5,6 +5,7 @@ Må gjøres:
 - Kaggle lagnavn
 - How to git
    - Swap in gustav code
+- Model interpretation
 
 
 Gjøres hvis tid:
