@@ -1,0 +1,12 @@
+Må gjøres:
+-Pipeline
+-Mer EDA/ feature enigineering, teste andre ting enn correlations, evt manipulere data og teste correlation da.
+-Kaggle lagnavn
+-How to git
+   -Swap in gustav code
+-
+
+Gjøres hvis tid:
+- Splitte testdata i 4 forskjellige fordelinger og sammenligne etc.
+-Auto ML
+    -Research
