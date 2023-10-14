@@ -1,6 +1,8 @@
 Må gjøres:
 -Pipeline
 -Mer EDA/ feature enigineering, teste andre ting enn correlations, evt manipulere data og teste correlation da.
+    - Sinus
+
 -Kaggle lagnavn
 -How to git
    -Swap in gustav code
