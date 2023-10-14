@@ -1,7 +1,7 @@
 Example workflow, dont work in main!:
 When in main:
 - git pull
-- git branch -b [branch name] (Personal name or algorithm or something, remove -b if already made a branch)
+- git branch [branch name] (Personal name or algorithm or something, remove -b if already made a branch)
 
 When in branch:
 - At the start and end of each session:
